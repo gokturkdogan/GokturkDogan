@@ -102,7 +102,7 @@
     <g class="l2">
       <circle cx="41" cy="185" r="4" fill="#3fb950"/>
       <text x="56" y="190" class="key">crafts</text>
-      <text x="186" y="190" class="fg">Fast, polished UIs · Vue · React · Angular · TypeScript</text>
+      <text x="186" y="190" class="fg">Polished UIs · solid APIs · green CI/CD pipelines</text>
     </g>
     <g class="l3">
       <circle cx="41" cy="217" r="4" fill="#d97757"/>

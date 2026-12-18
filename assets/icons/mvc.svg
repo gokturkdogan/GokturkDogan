@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64.5" height="48" viewBox="-44 0 344 256" fill="none" role="img" aria-label="ASP.NET MVC">
+  <title>ASP.NET MVC</title>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <!-- Model · View · Controller -->
+  <g stroke="#9B87F5" stroke-width="11" stroke-linecap="round">
+    <line x1="128" y1="70" x2="68" y2="178"/>
+    <line x1="128" y1="70" x2="188" y2="178"/>
+    <line x1="68" y1="178" x2="188" y2="178"/>
+  </g>
+  <g fill="#512BD4" stroke="#9B87F5" stroke-width="5">
+    <circle cx="128" cy="70" r="44"/>
+    <circle cx="68" cy="178" r="44"/>
+    <circle cx="188" cy="178" r="44"/>
+  </g>
+  <g fill="#FFFFFF" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="700" font-size="50" text-anchor="middle">
+    <text x="128" y="70" dy=".35em">M</text>
+    <text x="68" y="178" dy=".35em">V</text>
+    <text x="188" y="178" dy=".35em">C</text>
+  </g>
+</svg>

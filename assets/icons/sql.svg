@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56.25" height="48" viewBox="0 0 300 256" fill="none" role="img" aria-label="SQL">
+  <title>SQL</title>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <!-- database cylinder -->
+  <path d="M68 56v92c0 13 27 24 60 24s60-11 60-24V56" fill="#1F6FEB"/>
+  <path d="M68 87c0 13 27 24 60 24s60-11 60-24M68 118c0 13 27 24 60 24s60-11 60-24" stroke="#242938" stroke-width="6"/>
+  <ellipse cx="128" cy="56" rx="60" ry="22" fill="#58A6FF"/>
+  <text x="128" y="222" fill="#E6EDF3" font-family="'Segoe UI', Helvetica, Arial, sans-serif" font-weight="800" font-size="46" letter-spacing="3" text-anchor="middle">SQL</text>
+</svg>
