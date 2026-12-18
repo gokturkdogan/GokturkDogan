@@ -12,8 +12,8 @@
 
 <br />
 
-<a href="https://linkedin.com/in/gokturkdogan"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="https://instagram.com/gokturk.dogan"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+<a href="https://linkedin.com/in/gokturkdogan" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://instagram.com/gokturk.dogan" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
 <a href="mailto:gokturk.dogan@hotmail.com"><img src="https://img.shields.io/badge/%F0%9F%93%AB_Say_Hi-D97757?style=for-the-badge" alt="Email" /></a>
 <img src="https://komarev.com/ghpvc/?username=gokturkdogan&label=Profile%20views&color=7f5af0&style=for-the-badge" alt="Profile views" />
 
