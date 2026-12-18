@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="56.25" height="48" viewBox="0 0 300 256" fill="none" role="img" aria-label="React Native">
+  <title>React Native</title>
+  <rect width="256" height="256" rx="60" fill="#242938"/>
+  <!-- phone -->
+  <rect x="66" y="26" width="124" height="204" rx="22" stroke="#61DAFB" stroke-width="8"/>
+  <rect x="110" y="40" width="36" height="7" rx="3.5" fill="#61DAFB"/>
+  <rect x="113" y="210" width="30" height="6" rx="3" fill="#61DAFB" opacity=".7"/>
+  <!-- atom -->
+  <g transform="translate(128 128)" stroke="#61DAFB" stroke-width="6.5">
+    <ellipse rx="50" ry="18.5"/>
+    <ellipse rx="50" ry="18.5" transform="rotate(60)"/>
+    <ellipse rx="50" ry="18.5" transform="rotate(120)"/>
+    <circle r="9.5" fill="#61DAFB" stroke="none"/>
+  </g>
+</svg>

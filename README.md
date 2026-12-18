@@ -67,7 +67,17 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,html,css,sass,vue,pinia,react,angular,nodejs,php,flutter,git,github,vscode,figma&perline=8" alt="Tech stack" />
+<sub><b>🌐 WEB</b></sub>
+<br />
+<img src="https://skillicons.dev/icons?i=js,ts,html,css,sass,vue,pinia,react,angular,nodejs,php" alt="JavaScript, TypeScript, HTML, CSS, Sass, Vue, Pinia, React, Angular, Node.js, PHP" />
+
+<sub><b>📱 MOBILE &nbsp;·&nbsp; 🎮 GAME &nbsp;·&nbsp; 🧊 3D</b></sub>
+<br />
+<img src="./assets/icons/react-native.svg" alt="React Native" title="React Native" /><img src="https://skillicons.dev/icons?i=flutter,swift,kotlin,unity,blender" alt="Flutter, Swift, Kotlin, Unity, Blender" />
+
+<sub><b>🧰 DESIGN & TOOLING</b></sub>
+<br />
+<img src="https://skillicons.dev/icons?i=figma" alt="Figma" /><img src="./assets/icons/zeplin.svg" alt="Zeplin" title="Zeplin" /><img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code" />
 
 </div>
 
